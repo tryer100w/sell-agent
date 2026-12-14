@@ -1,0 +1,28 @@
+{
+  "name": "ops-agent-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "mkdir -p .tmp && TMPROOT=\"$(cygpath -m \"$PWD\")/.tmp\" && export TEMP=\"$TMPROOT\" TMP=\"$TMPROOT\" TMPDIR=\"$TMPROOT\" && vitest"
+  },
+  "dependencies": {
+    "vue": "3.5.41"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "5.2.4",
+    "@vue/test-utils": "2.4.11",
+    "jsdom": "24.1.3",
+    "vite": "5.4.21",
+    "vitest": "1.6.1"
+  },
+  "overrides": {
+    "nanoid": "3.3.18",
+    "source-map-js": "1.2.1",
+    "postcss": "8.5.26",
+    "rollup": "4.63.0"
+  }
+}

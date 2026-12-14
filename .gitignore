@@ -1,0 +1,25 @@
+# Python / pytest
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# 本地数据库与运行时数据（含演示/归档数据，不入库）
+backend/data/*.db
+backend/data/*.db-journal
+backend/data/*.sqlite
+backend/data/*.sqlite3
+
+# 前端依赖与构建产物
+frontend/node_modules/
+frontend/dist/
+frontend/.tmp/
+
+# 浏览器自动化与编辑器缓存
+.playwright-cli/
+.agent-browser/
+.DS_Store
+*.log
+*.swp
